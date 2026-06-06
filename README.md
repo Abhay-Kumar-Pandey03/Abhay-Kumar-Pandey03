@@ -1,0 +1,136 @@
+# Hi 👋, I'm Abhay Kumar Pandey
+
+### Full Stack Developer | Problem Solver | Software Engineering Enthusiast
+
+🎓 B.E. Computer Engineering @ IET DAVV, Indore (2023–2027) <br>
+📍 Indore, Madhya Pradesh, India <br>
+☁️ AWS Enthusiast | MERN Stack Developer | Backend Development
+
+---
+
+## 🚀 About Me
+
+* 🔭 Currently building scalable full-stack web applications
+* 🌱 Exploring System Design, Cloud Technologies, and Backend Engineering
+* 💻 Passionate about Software Development and Problem Solving
+* ⚡ Interested in MERN Stack, AWS Cloud, and Distributed Systems
+* 🎯 Seeking Software Engineering and Full Stack Development opportunities
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+![Java](https://skillicons.dev/icons?i=java)
+![JavaScript](https://skillicons.dev/icons?i=javascript)
+![C++](https://skillicons.dev/icons?i=cpp)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+
+### Frontend
+
+![React](https://skillicons.dev/icons?i=react)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![Tailwind](https://skillicons.dev/icons?i=tailwind)
+
+### Backend
+
+![NodeJS](https://skillicons.dev/icons?i=nodejs)
+![ExpressJS](https://skillicons.dev/icons?i=express)
+
+### Database
+
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+
+### Cloud & Tools
+
+![AWS](https://skillicons.dev/icons?i=aws)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Postman](https://skillicons.dev/icons?i=postman)
+![VSCode](https://skillicons.dev/icons?i=vscode)
+
+---
+
+## 💼 Experience
+
+### Backend Developer Intern | Paxtrade Global Pvt. Ltd. (Squar FT)
+
+📅 Jan 2026 – Mar 2026
+
+* Developed and maintained RESTful APIs using Node.js and Express.js
+* Implemented JWT Authentication and Middleware-based Security
+* Collaborated with frontend developers for seamless API integration
+* Participated in debugging, testing, deployment, and SDLC workflows
+* Leveraged AI-assisted development tools to improve productivity
+
+---
+
+## 🌟 Featured Projects
+
+### DevConnects
+
+A scalable developer networking platform built using the MERN Stack.
+
+#### Key Features
+
+- Real-time communication using WebSockets
+- Secure Authentication and Authorization
+- Razorpay Payment Gateway Integration
+- AWS EC2 Deployment with NGINX and PM2
+- Modular and Scalable Architecture
+
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js, AWS, Razorpay, WebSockets
+
+🔗 Repository: https://github.com/Abhay-Kumar-Pandey03/devConnects
+
+---
+
+### MealMate
+
+A modern food delivery frontend application focused on performance and user experience.
+
+#### Key Features
+
+- Redux Toolkit State Management
+- React Router Dynamic Routing
+- Real-time Cart Functionality
+- Responsive User Interface
+- Optimized React Component Architecture
+
+**Tech Stack:** React.js, Redux Toolkit, React Router, Tailwind CSS
+
+🔗 Repository: https://github.com/Abhay-Kumar-Pandey03/MealMate
+
+---
+
+## 📚 Relevant Coursework
+
+* Data Structures & Algorithms
+* Database Management Systems
+* Object-Oriented Programming
+* Operating Systems
+* Software Engineering
+* Computer Networks
+* Wireless & Mobile Networks
+
+---
+
+## 🏆 Achievements
+
+* Solved 300+ Data Structures and Algorithms Problems
+* Participated in AI & ML Workshop at IIT Roorkee
+
+---
+
+## 📫 Connect With Me
+
+* Email: [abhaypandey7067@gmail.com](mailto:abhaypandey7067@gmail.com)
+* LinkedIn: https://www.linkedin.com/in/abhay-kumar-pandey-/
+* Portfolio: https://my-portfolio-eta-ebon-38.vercel.app/
+
+---
+
+### "Consistency compounds. Small improvements every day lead to extraordinary results."
