@@ -88,21 +88,21 @@ A scalable developer networking platform built using the MERN Stack.
 
 ---
 
-### MealMate
+### 🍔 MealMate
 
-A modern food delivery frontend application focused on performance and user experience.
+MealMate is a full-stack food ordering application built using the MERN stack that enables users to browse restaurants, explore menus, manage carts, place orders, and contact support through an intuitive and responsive interface. The application also includes a secure admin dashboard for managing customer queries and protected resources.
 
-#### Key Features
+#### ✨ Key Features
 
-- Redux Toolkit State Management
-- React Router Dynamic Routing
-- Real-time Cart Functionality
-- Responsive User Interface
-- Optimized React Component Architecture
+- 🔐 JWT-based Authentication & Role-based Authorization
+- 🍽 Restaurant Browsing and Menu Exploration
+- 🛒 Redux Toolkit-powered Cart Management
+- 📦 Order Placement and History
+- 📩 Customer Contact Form with Admin Resolution Workflow
+- 👨‍💼 Protected Admin Dashboard
+- 📱 Fully Responsive User Interface
 
-**Tech Stack:** React.js, Redux Toolkit, React Router, Tailwind CSS
-
-🔗 Repository: https://github.com/Abhay-Kumar-Pandey03/MealMate
+**Tech Stack:** React.js • Redux Toolkit • React Router • Tailwind CSS • Node.js • Express.js • MongoDB • Mongoose • JWT • bcrypt.js
 
 ---
 
@@ -120,7 +120,7 @@ A modern food delivery frontend application focused on performance and user expe
 
 ## 🏆 Achievements
 
-* Solved 300+ Data Structures and Algorithms Problems
+* Solved 350+ Data Structures and Algorithms Problems
 * Participated in AI & ML Workshop at IIT Roorkee
 
 ---
