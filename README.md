@@ -10,11 +10,17 @@
 
 ## 🚀 About Me
 
-* 🔭 Currently building scalable full-stack web applications
-* 🌱 Exploring System Design, Cloud Technologies, and Backend Engineering
-* 💻 Passionate about Software Development and Problem Solving
-* ⚡ Interested in MERN Stack, AWS Cloud, and Distributed Systems
-* 🎯 Seeking Software Engineering and Full Stack Development opportunities
+- 🔭 Currently building scalable full-stack web applications
+- 🌱 Exploring System Design, Cloud Technologies, and Backend Engineering
+- 💻 Passionate about Software Development and Problem Solving
+- ⚡ Interested in MERN Stack, AWS Cloud, and Distributed Systems
+- 🎯 Seeking Software Engineering and Full Stack Development opportunities
+
+---
+
+## 💻 Coding Profiles
+
+- 🔗 **LeetCode:** https://leetcode.com/abhayp_30
 
 ---
 
@@ -58,19 +64,19 @@
 
 ### Backend Developer Intern | Paxtrade Global Pvt. Ltd. (Squar FT)
 
-📅 Jan 2026 – Mar 2026
+📅 **Jan 2026 – Mar 2026**
 
-* Developed and maintained RESTful APIs using Node.js and Express.js
-* Implemented JWT Authentication and Middleware-based Security
-* Collaborated with frontend developers for seamless API integration
-* Participated in debugging, testing, deployment, and SDLC workflows
-* Leveraged AI-assisted development tools to improve productivity
+- Developed and maintained RESTful APIs using Node.js and Express.js
+- Implemented JWT Authentication and Middleware-based Security
+- Collaborated with frontend developers for seamless API integration
+- Participated in debugging, testing, deployment, and SDLC workflows
+- Leveraged AI-assisted development tools to improve productivity
 
 ---
 
 ## 🌟 Featured Projects
 
-### DevConnects
+### 🚀 DevConnects
 
 A scalable developer networking platform built using the MERN Stack.
 
@@ -84,7 +90,10 @@ A scalable developer networking platform built using the MERN Stack.
 
 **Tech Stack:** MongoDB, Express.js, React.js, Node.js, AWS, Razorpay, WebSockets
 
-🔗 Repository: https://github.com/Abhay-Kumar-Pandey03/devConnects
+🔗 **Repositories:**
+
+- *Frontend:* https://github.com/Abhay-Kumar-Pandey03/devConnects-frontend
+- *Backend:* https://github.com/Abhay-Kumar-Pandey03/devConnects
 
 ---
 
@@ -104,33 +113,34 @@ MealMate is a full-stack food ordering application built using the MERN stack th
 
 **Tech Stack:** React.js • Redux Toolkit • React Router • Tailwind CSS • Node.js • Express.js • MongoDB • Mongoose • JWT • bcrypt.js
 
+🔗 **Repository:**  
+https://github.com/Abhay-Kumar-Pandey03/MealMate
+
 ---
 
 ## 📚 Relevant Coursework
 
-* Data Structures & Algorithms
-* Database Management Systems
-* Object-Oriented Programming
-* Operating Systems
-* Software Engineering
-* Computer Networks
-* Wireless & Mobile Networks
+- Data Structures & Algorithms
+- Database Management Systems
+- Object-Oriented Programming
+- Operating Systems
+- Software Engineering
 
 ---
 
 ## 🏆 Achievements
 
-* Solved 350+ Data Structures and Algorithms Problems
-* Participated in AI & ML Workshop at IIT Roorkee
+- Solved **350+** Data Structures and Algorithms problems across LeetCode and GeeksforGeeks.
+- Participated in an **AI & ML Workshop** at IIT Roorkee.
 
 ---
 
 ## 📫 Connect With Me
 
-* Email: [abhaypandey7067@gmail.com](mailto:abhaypandey7067@gmail.com)
-* LinkedIn: https://www.linkedin.com/in/abhay-kumar-pandey-/
-* Portfolio: https://my-portfolio-eta-ebon-38.vercel.app/
+- 📧 **Email:** abhaypandey7067@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/abhay-kumar-pandey-/
+- 🌐 **Portfolio:** https://my-portfolio-eta-ebon-38.vercel.app/
 
 ---
 
-### "Consistency compounds. Small improvements every day lead to extraordinary results."
+> **"Consistency compounds. Small improvements every day lead to extraordinary results."**
